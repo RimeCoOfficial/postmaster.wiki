@@ -27,5 +27,5 @@ Branch/Revision | master
 
 ## Security
 
-**Use OpsWorks security groups** | yes
+**Use OpsWorks security groups** | Yes
 | :--- | :--- |
