@@ -8,8 +8,3 @@
 - ses-bounces
 - ses-complaints
 - ses-deliveries
-
-#### Debug
-- debug-ses-bounces
-- debug-ses-complaints
-- debug-ses-deliveries
