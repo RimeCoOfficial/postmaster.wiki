@@ -11,6 +11,7 @@ slow_query_log | 1 | &lt;engine-default&gt;
 innodb_autoinc_lock_mode | 0 | &lt;engine-default&gt;
 
 ---
+
 ## Instance
 ### DB Details
 #### Instance Specifications
@@ -36,7 +37,7 @@ VPC* | Default VPC (Default)
 Subnet Group | default (Default)
 Publicly Accessible | No
 Availability Zone | No Preference (Default)
-VPC Security Group(s) | rds (VPC)
+VPC Security Group(s) | Create new Security Group (Default)
 
 #### Database Options
 Database Name | ci_postmaster
