@@ -1,5 +1,4 @@
-Stack
-===
+## Stack
 
 ### Settings
 |     |     |
@@ -11,3 +10,18 @@ Stack
 **Default SSH key** | No default key
 **Hostname theme** | Baked Goods
 
+### Configuration management
+|     |     |
+| --- | --- |
+**Chef version** | 11.10
+**Use custom Chef cookbooks** | yes
+Repository type | Git
+Repository URL | https://github.com/RimeOfficial/opsworks-cookbooks
+Repository SSH key | –
+Branch/Revision | master
+**Manage Berkshelf** | no
+
+### Security
+|     |     |
+| --- | --- |
+**Use OpsWorks security groups** | yes
