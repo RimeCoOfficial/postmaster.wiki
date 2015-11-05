@@ -1,6 +1,6 @@
 ## AWS
 1. [[OpsWorks: Stack]]
-- [[ELB]]
+- [[Load Balancer]]
 - [[OpsWorks: Layers and Instances]]
 - [[RDS]]
 - [[OpsWorks: App]]
