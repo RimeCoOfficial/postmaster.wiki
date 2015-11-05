@@ -1,3 +1,8 @@
+## IAM: User `OpsWorks.postmaster`
+**Permissions:** `AmazonS3FullAccess`, `AmazonSESFullAccess`, `AmazonSQSFullAccess`
+
+Replace the `aws_account_id`, `aws_access_key`, `aws_secret_key` https://github.com/RimeOfficial/postmaster/blob/master/opsworks/custom.json#L7-L9
+
 ## Settings
 **Name** | Postmaster
 | :--- | :--- |
@@ -16,6 +21,9 @@ Repository URL | https://github.com/RimeOfficial/opsworks-cookbooks
 Repository SSH key | –
 Branch/Revision | master
 **Manage Berkshelf** | no
+
+#### Custom Json
+https://github.com/RimeOfficial/postmaster/blob/master/opsworks/custom.json
 
 ## Security
 
