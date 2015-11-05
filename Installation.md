@@ -16,3 +16,4 @@
 ## Others
 - [[Google Analytics]]
 - [[Tumblr App]]
+- [[GitHub Deploy]]
