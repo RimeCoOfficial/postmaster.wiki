@@ -55,7 +55,7 @@ VPC* | Default VPC `Default`
 Subnet Group | default `Default`
 Publicly Accessible | No
 Availability Zone | No Preference `Default`
-VPC Security Group(s) | Create new Security Group `Default`
+VPC Security Group(s) | Create new Security Group `Default` <br> AWS-OpsWorks-DB-Master-Server
 
 #### Database Options
 Database Name | ci_postmaster
