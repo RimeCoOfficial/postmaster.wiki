@@ -8,8 +8,9 @@ mail.example.com. | MX | 0	smtp.secureserver.net. <br> 10	mailstore1.secureserve
 
 # Domains
 `mail.example.com`
-- [x] Generate DKIM
+1. [x] Generate DKIM
 - Verify This Domain
+- Use Route 53
 
 # Emails
 `postmaster@mail.example.com`
