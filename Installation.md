@@ -11,7 +11,7 @@
 #### References
 - [[OpsWorks]]
 - [[IAM]]
-- [[Route53]]
+- [[Route 53]]
 
 ## Others
 - [[Google Analytics]]
