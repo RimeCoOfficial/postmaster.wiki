@@ -1,7 +1,7 @@
 ## Hosted Zone	
 Domain Name | Type | Record Set Count | Comment | Hosted Zone ID
 ----------- | ---- | ---------------- | ------- | --------------
-mail.example.com. | Public | 9 | |
+mail.example.com. | Public | 8 | |
 
 ## Records
 - 2 (NS, SOA)
