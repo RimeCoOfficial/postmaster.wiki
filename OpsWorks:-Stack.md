@@ -1,8 +1,3 @@
-## IAM: User `OpsWorks.postmaster`
-**Permissions:** `AmazonS3FullAccess`, `AmazonSESFullAccess`, `AmazonSQSFullAccess`
-
-Replace the `aws_account_id`, `aws_access_key`, `aws_secret_key` https://github.com/RimeOfficial/postmaster/blob/master/opsworks/custom.json#L7-L9
-
 ## Settings
 **Name** | Postmaster
 | :--- | :--- |
@@ -24,6 +19,12 @@ Branch/Revision | master
 
 #### Custom Json
 https://github.com/RimeOfficial/postmaster/blob/master/opsworks/custom.json
+
+> #### IAM: User `OpsWorks.postmaster`
+> **Permissions:** `AmazonS3FullAccess`, `AmazonSESFullAccess`, `AmazonSQSFullAccess`
+
+> Replace the `aws_account_id`, `aws_access_key`, `aws_secret_key`
+> https://github.com/RimeOfficial/postmaster/blob/master/opsworks/custom.json#L7-L9
 
 ## Security
 
