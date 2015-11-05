@@ -4,7 +4,7 @@
 - [[OpsWorks Layers]] and instances
 - [[RDS]]
 - [[OpsWorks App]]
-- [[SNS]], [[SQS]]
+- [[SNS-SQS]]
 - [[SES]]
 - [[S3]]
 
