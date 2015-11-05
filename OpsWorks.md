@@ -1,3 +1,3 @@
 1. [[OpsWorks: Stack]]
-- [[OpsWorks: Layers]]
+- [[OpsWorks: Layers and Instances]]
 - [[OpsWorks: App]]
