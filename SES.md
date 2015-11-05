@@ -1,0 +1,10 @@
+# Route 53 - Mail Exchange
+Incoming mails
+
+Name | Type | Value
+---- | ---- | -----
+rime.co. | MX | 0	smtp.secureserver.net. <br> 10	mailstore1.secureserver.net.
+
+
+# Domains
+postmaster@example.com
