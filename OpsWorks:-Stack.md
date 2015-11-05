@@ -16,7 +16,7 @@ Repository URL | https://github.com/RimeOfficial/opsworks-cookbooks
 Repository SSH key | –
 Branch/Revision | master
 **Manage Berkshelf** | No
-**Custom JSON** | [blob/master/opsworks/custom.json](../blob/master/opsworks/custom.json])
+**Custom JSON** | [blob/master/opsworks/custom.json](../blob/master/opsworks/custom.json)
 
 > #### IAM
 > **User:** `OpsWorks.postmaster`  
