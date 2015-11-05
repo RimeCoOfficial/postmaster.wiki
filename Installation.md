@@ -1,5 +1,5 @@
 ## AWS
-- [[OpsWorks]]
+1. [[OpsWorks]]
 - [[ELB]]
 - [[OpsWorks Layers]] and instances
 - [[RDS]]
