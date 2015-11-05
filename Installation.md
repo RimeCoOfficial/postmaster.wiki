@@ -8,10 +8,10 @@
 - [[SES]]
 - [[S3]]
 
-## Others
-- [[Google Analytics]]
-- [[Tumblr App]]
-
 #### References
 - [[IAM]]
 - [[Route53]]
+
+## Others
+- [[Google Analytics]]
+- [[Tumblr App]]
