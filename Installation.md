@@ -9,8 +9,8 @@
 - [[S3]]
 
 ## Others
-- [[GA]]
-- [[Tumblr]]
+- [[Google Analytics]]
+- [[Tumblr App]]
 
 #### References
 - [[IAM]]
