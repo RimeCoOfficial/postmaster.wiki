@@ -1,4 +1,4 @@
-# Domains `mail.example.com`
+## Domains `mail.example.com`
  
 1. Generate DKIM
 - Verify This Domain
@@ -19,6 +19,6 @@ Name | Type | Value
 ---- | ---- | -----
 mail.example.com. | MX | 0	smtp.secureserver.net. <br> 10	mailstore1.secureserver.net.
 
-# Emails `postmaster@mail.example.com`
+## Emails `postmaster@mail.example.com`
 
 ### Notifications
