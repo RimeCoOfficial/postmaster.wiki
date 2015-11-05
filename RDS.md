@@ -12,24 +12,6 @@ innodb_autoinc_lock_mode | 0 | &lt;engine-default&gt;
 
 ---
 
-## Security Group
-Security group name | rds
-:--- | :---
-Description | rds
-VPC | `Default`
-
-### Inbound 
-Type | Protocol | Port Range | Source
----- | -------- | ---------- | ------
-MYSQL/Aurora | TCP | 3306 | sg-abcdefgh (AWS-OpsWorks-PHP-App-Server)
-
-### Outbound 
-Type | Protocol | Port Range | Source
----- | -------- | ---------- | ------
-All traffic | All | 0-65535 | Anywhere 0.0.0.0/0
-
----
-
 ## Instance
 ### DB Details
 #### Instance Specifications
@@ -55,7 +37,7 @@ VPC* | Default VPC `Default`
 Subnet Group | default `Default`
 Publicly Accessible | No
 Availability Zone | No Preference `Default`
-VPC Security Group(s) | Create new Security Group `Default` <br> AWS-OpsWorks-DB-Master-Server
+VPC Security Group(s) | AWS-OpsWorks-DB-Master-Server
 
 #### Database Options
 Database Name | ci_postmaster
