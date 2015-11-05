@@ -21,33 +21,33 @@ License Model | General Public License
 DB Engine Version | 5.6.23
 DB Instance Class | db.t2.micro
 Multi-AZ Deployment | No
-Storage Type | General Purpose (SSD)
+Storage Type | General Purpose (SSD) `Default`
 Allocated Storage* | 10 GB
 
 #### Settings
-DB Instance Identifier*	| mydbinstance
+DB Instance Identifier* | mydbinstance
 :--- | :---
 Master Username* | awsuser
 Master Password* | mypassword
 
 ### Advanced Settings
 #### Network & Security
-VPC* | Default VPC (Default)
+VPC* | Default VPC `Default`
 :--- | :---
-Subnet Group | default (Default)
+Subnet Group | default `Default`
 Publicly Accessible | No
-Availability Zone | No Preference (Default)
-VPC Security Group(s) | Create new Security Group (Default)
+Availability Zone | No Preference `Default`
+VPC Security Group(s) | Create new Security Group `Default`
 
 #### Database Options
 Database Name | ci_postmaster
 :--- | :---
-Database Port | 3306 (Default)
+Database Port | 3306 `Default`
 DB Parameter Group | basic-pg
-Option Group | default.mysql5.6 (Default)
+Option Group | default.mysql5.6 `Default`
 
 #### Backup
-Default
+`Default`
 
 #### Maintenance
-Default
+`Default`
