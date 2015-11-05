@@ -1,4 +1,18 @@
-## DB Details
+## Parameter Group
+Parameter Group Family | mysql5.6  
+:--- | :---
+Name | basic-pg
+Description | basic pg
+
+### Parameters Comparison
+Parameter | basic-pg | default.mysql5.6
+:--- | :--- | :---
+slow_query_log | 1 | &lt;engine-default&gt;
+innodb_autoinc_lock_mode | 0 | &lt;engine-default&gt;
+
+---
+## Instance
+### DB Details
 #### Instance Specifications
 DB Engine | mysql
 :--- | :---
@@ -15,15 +29,20 @@ DB Instance Identifier*	| mydbinstance
 Master Username* | awsuser
 Master Password* | mypassword
 
-## Advanced Settings
+### Advanced Settings
 #### Network & Security
+VPC* | Default VPC (Default)
+Subnet Group | default (Default)
+Publicly Accessible | No
+Availability Zone | No Preference (Default)
+VPC Security Group(s) | rds (VPC)
 
 #### Database Options
 Database Name | ci_postmaster
 :--- | :---
 Database Port | 3306 (Default)
-DB Parameter Group | default.mysql5.6
-Option Group | default.mysql5.6
+DB Parameter Group | basic-pg
+Option Group | default.mysql5.6 (Default)
 
 #### Backup
 Default
