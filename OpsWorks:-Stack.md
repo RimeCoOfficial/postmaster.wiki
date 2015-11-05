@@ -10,15 +10,13 @@
 ## Configuration management
 **Chef version** | 11.10
 | :--- | :--- |
-**Use custom Chef cookbooks** | yes
+**Use custom Chef cookbooks** | Yes
 Repository type | Git
 Repository URL | https://github.com/RimeOfficial/opsworks-cookbooks
 Repository SSH key | –
 Branch/Revision | master
-**Manage Berkshelf** | no
-
-#### Custom Json
-https://github.com/RimeOfficial/postmaster/blob/master/opsworks/custom.json
+**Manage Berkshelf** | No
+**Custom JSON** | https://github.com/RimeOfficial/postmaster/blob/master/opsworks/custom.json
 
 > #### IAM
 > **User:** `OpsWorks.postmaster`  
