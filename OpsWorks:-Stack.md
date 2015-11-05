@@ -25,7 +25,6 @@ https://github.com/RimeOfficial/postmaster/blob/master/opsworks/custom.json
 > **Permissions:** `AmazonS3FullAccess`, `AmazonSESFullAccess`, `AmazonSQSFullAccess`
 >
 > Replace `aws_account_id`, `aws_access_key`, `aws_secret_key`
-> https://github.com/RimeOfficial/postmaster/blob/master/opsworks/custom.json#L7-L9
 > [blob/master/opsworks/custom.json#L7-L9](../../blob/master/opsworks/custom.json#L7-L9)
 
 ## Security
