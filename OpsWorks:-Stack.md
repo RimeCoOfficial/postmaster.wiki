@@ -1,7 +1,6 @@
 ## Settings
-|     |     |
-| --- | --- |
 **Name** | Postmaster
+| :--- | :--- |
 **Region** | US West (Oregon)
 **Default operating system** | Ubuntu 14.04 LTS
 **Default root device type** | EBS backed
@@ -9,9 +8,8 @@
 **Hostname theme** | Baked Goods
 
 ## Configuration management
-|     |     |
-| --- | --- |
 **Chef version** | 11.10
+| :--- | :--- |
 **Use custom Chef cookbooks** | yes
 Repository type | Git
 Repository URL | https://github.com/RimeOfficial/opsworks-cookbooks
@@ -20,6 +18,6 @@ Branch/Revision | master
 **Manage Berkshelf** | no
 
 ## Security
-|     |     |
-| --- | --- |
+
 **Use OpsWorks security groups** | yes
+| :--- | :--- |
