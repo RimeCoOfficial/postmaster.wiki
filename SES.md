@@ -1,11 +1,3 @@
-# Route 53 - Mail Exchange
-Incoming mails
-
-Name | Type | Value
----- | ---- | -----
-mail.example.com. | MX | 0	smtp.secureserver.net. <br> 10	mailstore1.secureserver.net.
-
-
 # Domains
 `mail.example.com`
  
@@ -22,5 +14,13 @@ a29aefa73026274b8295396b37c45447._domainkey.mail.example.com. | CNAME | a29aefa7
 bd4d421819d0ecbd730bb29a7eea25c0._domainkey.mail.example.com. | CNAME | bd4d421819d0ecbd730bb29a7eea25c0.dkim.amazonses.com
 c69af968a9a59428b3dc1b67bdee1a1a._domainkey.mail.example.com. | CNAME | c69af968a9a59428b3dc1b67bdee1a1a.dkim.amazonses.com
 
+**GoDaddy settings for incoming mails**
+
+Name | Type | Value
+---- | ---- | -----
+mail.example.com. | MX | 0	smtp.secureserver.net. <br> 10	mailstore1.secureserver.net.
+
 # Emails
 `postmaster@mail.example.com`
+
+### Notifications
