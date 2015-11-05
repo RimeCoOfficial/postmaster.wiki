@@ -1,6 +1,4 @@
-## Stack
-
-### Settings
+## Settings
 |     |     |
 | --- | --- |
 **Name** | Postmaster
@@ -10,7 +8,7 @@
 **Default SSH key** | No default key
 **Hostname theme** | Baked Goods
 
-### Configuration management
+## Configuration management
 |     |     |
 | --- | --- |
 **Chef version** | 11.10
@@ -21,7 +19,7 @@ Repository SSH key | –
 Branch/Revision | master
 **Manage Berkshelf** | no
 
-### Security
+## Security
 |     |     |
 | --- | --- |
 **Use OpsWorks security groups** | yes
