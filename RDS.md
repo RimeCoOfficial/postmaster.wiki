@@ -32,6 +32,7 @@ Master Password* | mypassword
 ### Advanced Settings
 #### Network & Security
 VPC* | Default VPC (Default)
+:--- | :---
 Subnet Group | default (Default)
 Publicly Accessible | No
 Availability Zone | No Preference (Default)
