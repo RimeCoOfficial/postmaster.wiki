@@ -12,6 +12,24 @@ innodb_autoinc_lock_mode | 0 | &lt;engine-default&gt;
 
 ---
 
+## Security Group
+Security group name | rds
+:--- | :---
+Description | rds
+VPC | `Default`
+
+### Inbound 
+Type | Protocol | Port Range | Source
+---- | -------- | ---------- | ------
+MYSQL/Aurora | TCP | 3306 | sg-abcdefgh (AWS-OpsWorks-PHP-App-Server)
+
+### Outbound 
+Type | Protocol | Port Range | Source
+---- | -------- | ---------- | ------
+All traffic | All | 0-65535 | Anywhere 0.0.0.0/0
+
+---
+
 ## Instance
 ### DB Details
 #### Instance Specifications
