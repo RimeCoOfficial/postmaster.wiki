@@ -1,6 +1,5 @@
 ## IAM
-### Create `User`
-`GitHub.postmaster`
+**User:** `GitHub.postmaster`
 
 ### Inline Policies
 `opsworks:CreateDeployment`
@@ -21,10 +20,9 @@
 }
 ```
 
-## GitHub - Services `AWS OpsWorks`
-    |     |
---- | --- |
+## GitHub - repo/settings/hooks `AWS OpsWorks`
 App | [[OpsWorks: app]] **OpsWorks ID**
+:--- | :--- 
 Stack | [[OpsWorks: stack]] **OpsWorks ID**
 Branch name | `master`
 GitHub api url | |
