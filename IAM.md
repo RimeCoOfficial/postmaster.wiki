@@ -1,1 +1,1 @@
-- [[OpsWorks: Stack#iam user opsworkspostmaster]]
+- [[OpsWorks: Stack#iam]]
