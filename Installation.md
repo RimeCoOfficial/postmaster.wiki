@@ -1,9 +1,9 @@
 ## AWS
-1. [[OpsWorks]]
+1. [[OpsWorks: Stack]]
 - [[ELB]]
-- [[OpsWorks Layers]] and instances
+- [[OpsWorks: Layers]] and instances
 - [[RDS]]
-- [[OpsWorks App]]
+- [[OpsWorks: App]]
 - [[SNS, SQS]]
 - [[SES]]
 - [[S3]]
