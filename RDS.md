@@ -35,7 +35,7 @@ Master Password* | mypassword
 VPC* | Default VPC `Default`
 :--- | :---
 Subnet Group | default `Default`
-Publicly Accessible | No
+Publicly Accessible | Yes `Default`
 Availability Zone | No Preference `Default`
 VPC Security Group(s) | AWS-OpsWorks-DB-Master-Server
 
