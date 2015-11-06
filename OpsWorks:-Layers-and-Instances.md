@@ -17,7 +17,7 @@ Hostname | puff-pastry `Default`
 :--- | :---
 Size | t2.micro
 Subnet | `Default`
-Scaling type | 24/7
+Scaling type | 24/7 `Default`
 
 Hostname | donut `Default`
 :--- | :---
