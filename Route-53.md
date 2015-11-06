@@ -1,8 +1,9 @@
 ## Hosted Zone	
 Domain Name | Type | Record Set Count | Comment | Hosted Zone ID
 ----------- | ---- | ---------------- | ------- | --------------
-mail.example.com. | Public | 8 | |
+mail.example.com. | Public | 9 | |
 
 ## Records
 - 2 Default (NS, SOA)
+- 1 [[Load-Balancer#route-53]] (A)
 - 5 [[SES#route-53---records]] (MX, TXT, 3 CNAME)
