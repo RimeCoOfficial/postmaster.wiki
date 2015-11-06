@@ -16,3 +16,14 @@ default | default VPC security group
 Ping Protocol | TCP
 :--- | :---
 Ping Port | 80
+
+# Route 53
+Name: | mail.rime.co.  
+:--- | :---
+Type: | A  - IPv4 address
+Alias: |Yes
+Alias Target: | -- *Elastic Load Balancers* -- PHP-LB
+
+Name | Type | Value
+---- | ---- | -----
+mail.example.com | A | ALIAS dualstack.php-lb-1234567890.us-west-2.elb.amazonaws.com.
