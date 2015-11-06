@@ -12,6 +12,7 @@ Database name | ci_postmaster
 
 ## Application Source
 Repository type | Git
+:--- | :---
 Repository URL | https://github.com/RimeOfficial/postmaster
 Repository SSH key | 
 Branch/Revision | master
