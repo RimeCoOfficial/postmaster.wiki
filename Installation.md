@@ -1,8 +1,8 @@
 ## AWS
 1. [[OpsWorks: Stack]]
 - [[Load Balancer]]
-- [[OpsWorks: Layers and Instances]]
 - [[RDS]]
+- [[OpsWorks: Layers and Instances]]
 - [[OpsWorks: App]]
 - [[SNS, SQS]]
 - [[SES]]
