@@ -26,12 +26,3 @@ mail.example.com
 ## SSL Settings
 Enable SSL | No
 :--- | :---
-
-## Custom Chef Recipes
-Repository URL | `https://github.com/RimeOfficial/opsworks-cookbooks`
-:--- | :---
-Setup     | 
-Configure | 
-Deploy    | `composer::install`, `phpenv::php_env_vars`, `cronjobs::default`
-Undeploy  | 
-Shutdown  | 
