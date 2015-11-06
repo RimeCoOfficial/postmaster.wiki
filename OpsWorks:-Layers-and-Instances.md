@@ -2,11 +2,11 @@
 #### OpsWorks
 Layer type | PHP App Server
 :--- | :---
-Elastic Load Balancer | PHP-LB [[Load Balancer]]
+Elastic Load Balancer | PHP-LB ([[Load Balancer]])
 Instance Shutdown Behavior | Wait `Default`
 
 #### RDS
-mydbinstance [[RDS]]
+mydbinstance ([[RDS]])
 
 User | awsuser
 :--- | :---
