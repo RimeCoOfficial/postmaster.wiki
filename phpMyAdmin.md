@@ -1,18 +1,27 @@
-https://github.com/takayukii/cookbooks/tree/master/phpmyadmin
+## OpsWorks
+#### Stack
+**Name** | Postmaster
+| :--- | :--- |
+**Region** | US West (Oregon)
+**Default operating system** | Ubuntu 14.04 LTS
+**Hostname theme** | Greek Deities
 
-`nginx::node_proxy`
-```json
-{
-  "nginx": {
-    "node_proxy": {
-      "http_port": 8080,
-      "https_port": 44380,
-      "wss_port": 3000,
-      "phpmyadmin_name": "phpmyadmin"
-    }
-  },
-  "phpmyadmin": {
-    "db_hostname": "mydbinstance.jaeqkkqniuuw.us-west-2.rds.amazonaws.com"
-  }
-}
+#### Layer
+Layer type | PHP App Server
+:--- | :---
+
+#### App
+Name | phpMyAdmin
+:--- | :---
+Repository URL | https://github.com/RimeOfficial/phpMyAdmin
+Branch/Revision | master
+
+##### Environment Variables
+Key | Value
+--- | ---
+host | mydbinstance.qwhsdahdjauw.us-west-2.rds.amazonaws.com:3306
+
+## phpMyAdmin
+```
+http://instance_ip/phpmyadmin
 ```
