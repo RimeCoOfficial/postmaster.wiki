@@ -2,7 +2,8 @@
 **User:** `GitHub.postmaster`
 
 ### Inline Policies
-`opsworks:CreateDeployment`
+**Name:** `OpsWorks.CreateDeployment`  
+**Document:**
 ```json
 {
   "Statement": [
