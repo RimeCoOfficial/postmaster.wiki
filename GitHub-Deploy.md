@@ -25,7 +25,7 @@
 App | [[OpsWorks: app]] **OpsWorks ID**
 :--- | :--- 
 Stack | [[OpsWorks: stack]] **OpsWorks ID**
-Branch name | `master`
+Branch name | master
 GitHub api url | |
 Aws access key | ABCDEFGHIJKLMNOPQRST
 Aws secret access key | ∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗
