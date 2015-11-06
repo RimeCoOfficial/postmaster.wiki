@@ -6,7 +6,7 @@ Elastic Load Balancer | PHP-LB [[Load Balancer]]
 Instance Shutdown Behavior | Wait `Default`
 
 #### RDS
-[[RDS]] mydbinstance
+mydbinstance [[RDS]]
 
 User | awsuser
 :--- | :---
