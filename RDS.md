@@ -1,3 +1,23 @@
+## EC2 Security Group
+
+Security group name | rds
+:--- | :---
+Description | rds
+VPC | * denotes default VPC `Default`
+
+#### Inbound
+Type | Protocol |Port Range | Source
+--- | --- | --- | --- | ---
+MYSQL/Aurora | TCP | 3306 | sg-as3ejdf1 (AWS-OpsWorks-PHP-App-Server)
+MYSQL/Aurora | TCP | 3306 | sg-gdiw23sv (AWS-OpsWorks-nodejs-App-Server)
+
+#### Outbound `Default`
+Type | Protocol |Port Range | Source
+--- | --- | --- | --- | ---
+All traffic | All | All | 0.0.0.0/0
+
+---
+
 ## Parameter Group
 Parameter Group Family | mysql5.6  
 :--- | :---
