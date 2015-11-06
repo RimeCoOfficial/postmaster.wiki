@@ -54,5 +54,5 @@ Option Group | default.mysql5.6 `Default`
 
 ---
 
-> Replace `db_hostname`  
-> [blob/master/opsworks/custom.json#L7](../blob/master/opsworks/custom.json#L7)
+## Config
+Update `db_hostname` in [../blob/master/opsworks/custom.json#L7](../blob/master/opsworks/custom.json#L7)
