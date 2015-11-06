@@ -57,7 +57,7 @@ VPC* | Default VPC `Default`
 Subnet Group | default `Default`
 Publicly Accessible | Yes `Default`
 Availability Zone | No Preference `Default`
-VPC Security Group(s) | AWS-OpsWorks-DB-Master-Server
+VPC Security Group(s) | RDS
 
 #### Database Options
 Database Name | ci_postmaster
