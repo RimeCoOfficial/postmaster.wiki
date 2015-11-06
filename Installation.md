@@ -2,6 +2,7 @@
 1. [[OpsWorks: Stack]]
 - [[Load Balancer]]
 - [[RDS]]
+- [[phpMyAdmin]]
 - [[OpsWorks: Layers and Instances]]
 - [[OpsWorks: App]]
 - [[SNS, SQS]]
