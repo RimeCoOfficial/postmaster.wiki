@@ -30,8 +30,8 @@ Enable SSL | No
 ## Custom Chef Recipes
 Repository URL | `https://github.com/RimeOfficial/opsworks-cookbooks`
 :--- | :---
-**Setup**            | 
-**Configure**        | 
-**Deploy**           | `composer::install`, `phpenv::php_env_vars`
-**Undeploy**         | 
-**Shutdown**         | 
+Setup     | 
+Configure | 
+Deploy    | `composer::install`, `phpenv::php_env_vars`
+Undeploy  | 
+Shutdown  | 
