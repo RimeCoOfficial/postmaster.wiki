@@ -8,8 +8,8 @@ VPC | * denotes default VPC `Default`
 #### Inbound
 Type | Protocol |Port Range | Source
 --- | --- | --- | --- | ---
-MYSQL/Aurora | TCP | 3306 | sg-as3ejdf1 (AWS-OpsWorks-PHP-App-Server)
-MYSQL/Aurora | TCP | 3306 | sg-gdiw23sv (AWS-OpsWorks-nodejs-App-Server)
+MYSQL/Aurora | TCP | 3306 | sg-XXXXXXXX (AWS-OpsWorks-PHP-App-Server)
+MYSQL/Aurora | TCP | 3306 | sg-XXXXXXXX (AWS-OpsWorks-nodejs-App-Server)
 
 #### Outbound `Default`
 Type | Protocol |Port Range | Source
