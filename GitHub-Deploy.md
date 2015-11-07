@@ -27,7 +27,7 @@ App | [[OpsWorks: app]] **OpsWorks ID**
 Stack | [[OpsWorks: stack]] **OpsWorks ID**
 Branch name | master
 GitHub api url | |
-Aws access key | ABCDEFGHIJKLMNOPQRST
+Aws access key | XXXXXXXXXXXXXXXXXXXX
 Aws secret access key | ∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗
 GitHub token | |
 
