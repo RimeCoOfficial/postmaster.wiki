@@ -17,10 +17,11 @@ XXXXX._domainkey.mail.example.com. | CNAME | XXXXX.dkim.amazonses.com
 
 Name | Type | Value
 ---- | ---- | -----
-mail.example.com. | MX | 0	smtp.secureserver.net. <br> 10	mailstore1.secureserver.net.
+mail.example.com. | MX | 0  smtp.secureserver.net. <br> 10  mailstore1.secureserver.net.
 
 #### Notifications
-bounces, complaints, deliveries - [SNS Topics](../SNS,-SQS)
+- bounces, complaints, deliveries - [SNS Topics](../SNS,-SQS)
+- Email feedback - Disable
 
 #### DKIM
 Enable
@@ -28,7 +29,8 @@ Enable
 ## Emails `postmaster@mail.example.com`
 
 #### Notifications
-bounces, complaints, deliveries - [SNS Topics](../SNS,-SQS)
+- bounces, complaints, deliveries - [SNS Topics](../SNS,-SQS)
+- Email feedback - Disable
 
 #### DKIM
 Enable
