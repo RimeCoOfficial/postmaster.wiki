@@ -36,3 +36,6 @@ Enable
 Enable
 
 ## Domain SPF
+Name | Type | Value
+---- | ---- | -----
+mail.example.com. | TXT | "<Value>v=spf1 a mx include:amazonses.com ~all</Value>"
