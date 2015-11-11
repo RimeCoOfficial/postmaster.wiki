@@ -23,7 +23,7 @@ Branch/Revision | master
 > **Permissions:** `AmazonS3FullAccess`, `AmazonSESFullAccess`, `AmazonSQSFullAccess`
 >
 > Replace `aws_account_id`, `aws_access_key`, `aws_secret_key`
-> [blob/master/opsworks/custom.json#L10-L12](../blob/master/opsworks/custom.json#L12-L14)
+> [blob/master/opsworks/custom.json#L12-L14](../blob/master/opsworks/custom.json#L12-L14)
 
 ## Security
 
