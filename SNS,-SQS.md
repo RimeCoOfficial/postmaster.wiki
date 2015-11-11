@@ -9,4 +9,4 @@
 - ses-complaints
 - ses-deliveries
 
-**Subscribe the queues to respective notification topics.*
+Subscribe the queues to respective notification topics.
