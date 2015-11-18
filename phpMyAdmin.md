@@ -19,7 +19,7 @@ Branch/Revision | master
 ##### Environment Variables
 Key | Value
 --- | ---
-host | mydbinstance.XXXXXXXXXXXX.us-west-2.rds.amazonaws.com
+host | mydbinstance.XXXXXXXXXXXX.us-east-1.rds.amazonaws.com
 
 ## phpMyAdmin
 ```
