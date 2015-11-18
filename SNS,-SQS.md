@@ -4,7 +4,7 @@
 - ses-deliveries
 
 ## SQS Queues
-**Region:** US West (Oregon) `Default`
+**Region:** US East (N. Virginia) `Default`
 - ses-bounces
 - ses-complaints
 - ses-deliveries
