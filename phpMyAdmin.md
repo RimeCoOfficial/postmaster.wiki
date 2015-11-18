@@ -1,6 +1,6 @@
 ## OpsWorks
 #### Stack
-**Name** | Postmaster
+**Name** | phpMyAdmin
 | :--- | :--- |
 **Region** | US East (N. Virginia)
 **Default operating system** | Ubuntu 14.04 LTS
