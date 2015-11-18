@@ -1,7 +1,7 @@
 ## Settings
 **Name** | Postmaster
 | :--- | :--- |
-**Region** | US West (Oregon)
+**Region** | US East (N. Virginia)
 **Default operating system** | Ubuntu 14.04 LTS
 **Default root device type** | EBS backed
 **Default SSH key** | No default key
