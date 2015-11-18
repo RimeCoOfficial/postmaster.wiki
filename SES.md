@@ -7,7 +7,7 @@
 ##### Route 53 - Records
 Name | Type | Value
 ---- | ---- | -----
-mail.example.com | MX | 10 inbound-smtp.us-west-2.amazonaws.com
+mail.example.com | MX | 10 inbound-smtp.us-east-1.amazonaws.com
 _amazonses.mail.example.com. | TXT | "XXXXX"
 XXXXX._domainkey.mail.example.com. | CNAME | XXXXX.dkim.amazonses.com
 XXXXX._domainkey.mail.example.com. | CNAME | XXXXX.dkim.amazonses.com
