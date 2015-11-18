@@ -2,7 +2,7 @@
 #### Stack
 **Name** | Postmaster
 | :--- | :--- |
-**Region** | US West (Oregon)
+**Region** | US East (N. Virginia)
 **Default operating system** | Ubuntu 14.04 LTS
 **Hostname theme** | Greek Deities
 
