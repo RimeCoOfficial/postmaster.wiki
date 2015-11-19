@@ -1,4 +1,4 @@
-## Hosted Zone	
+## Hosted Zone `postmaster`
 Domain Name | Type | Record Set Count | Comment | Hosted Zone ID
 ----------- | ---- | ---------------- | ------- | --------------
 postmaster.example.com. | Public | 3 | |
@@ -7,7 +7,7 @@ postmaster.example.com. | Public | 3 | |
 - 2 Default (NS, SOA)
 - 1 [[Load-Balancer#route-53]] (A)
 
-## Hosted Zone	
+## Hosted Zone `mail`
 Domain Name | Type | Record Set Count | Comment | Hosted Zone ID
 ----------- | ---- | ---------------- | ------- | --------------
 mail.example.com. | Public | 6 | |
