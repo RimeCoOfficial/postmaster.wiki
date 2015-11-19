@@ -29,7 +29,7 @@ Scaling type | Load-based
 ## Recipes
 Repository URL | `https://github.com/RimeOfficial/opsworks-cookbooks`
 :--- | :---
-Setup     | 
+Setup     | `aws-cache::default`
 Configure | 
 Deploy    | `composer::install`, `phpenv::php_env_vars`, `cronjobs::default`
 Undeploy  | 
