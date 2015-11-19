@@ -5,9 +5,11 @@ Load Balancer name: | PHP-LB
 Create LB Inside: | My Default VPC `Default`
 
 ## Step 2: Security Groups
+**Assign a security group:** Select an existing security group
+
 Name | Description
 :--- | :---
-default | default VPC security group
+default | AWS-OpsWorks-LB-Server
 
 ## Step 3: Security Settings
 `Default`
