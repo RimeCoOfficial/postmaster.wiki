@@ -7,9 +7,9 @@ Create LB Inside: | My Default VPC `Default`
 ## Step 2: Security Groups
 **Assign a security group:** Select an existing security group
 
-Name | Description
-:--- | :---
-default | AWS-OpsWorks-LB-Server
+Security Group ID | Name | Description
+--- | --- | ---
+sg-XXXXXXXX | default | AWS-OpsWorks-LB-Server | AWS OpsWorks load balancer - do not change or delete
 
 ## Step 3: Security Settings
 `Default`
