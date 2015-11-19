@@ -26,4 +26,4 @@ Alias Target: | -- *Elastic Load Balancers* -- PHP-LB
 
 Name | Type | Value
 ---- | ---- | -----
-mail.example.com | A | ALIAS dualstack.php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com.
+postmaster.example.com | A | ALIAS dualstack.php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com.
