@@ -4,11 +4,11 @@ Icon made by [Freepik](http://www.freepik.com"Freepik") from [www.flaticon.com](
 
 ### Logo `500x500`
 
-  ![logo](../../assets/img/logo.png)
+[[assets/img/logo.png]]
 
 
 
 ### Favicon `16x16`
 
-![favicon](../../assets/img/favicon.png)
+[[assets/img/favicon.png]]
 
