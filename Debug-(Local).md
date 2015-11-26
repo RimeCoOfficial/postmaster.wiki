@@ -12,7 +12,10 @@ ls -a -l
 ```
 
 ## MySQL
+```sh
+sudo nano /usr/local/opt/mysql/my.cnf
 ```
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-SET time_zone = "+00:00";
+```
+default_time_zone='+00:00'
+innodb_autoinc_lock_mode=0
 ```
