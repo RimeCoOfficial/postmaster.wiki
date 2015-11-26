@@ -15,7 +15,16 @@ ls -a -l
 ```sh
 sudo nano /usr/local/opt/mysql/my.cnf
 ```
+
+insert the following lines
 ```
 default_time_zone='+00:00'
 innodb_autoinc_lock_mode=0
 ```
+
+restart
+```sh
+mysql.server restart
+```
+
+https://gist.github.com/suvozit/6dda7971e240f0a3f282#test
