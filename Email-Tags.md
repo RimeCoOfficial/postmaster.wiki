@@ -1,3 +1,19 @@
+System Vars
+- `_subject`
+- `_to_email`
+- `_to_email_name`
+- `_from_email`
+- `_from_email_name`
+- `_tumblr_post_link`
+- `_unsubscribe_link`
+- `_web_link`
+- `_current_day`
+- `_current_day_number`
+- `_current_date`
+- `_current_month`
+- `_current_month_number`
+- `_current_year`
+
 ## Essential
 #### HTML
 - Webversion link:  
