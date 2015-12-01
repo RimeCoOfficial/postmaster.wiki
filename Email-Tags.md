@@ -1,9 +1,9 @@
 ## System Vars
 - `_subject`
 - `_to_email`
-- `_to_email_name`
-- `_from_email`
-- `_from_email_name`
+- `_to_name`
+- `_reply_to_email`
+- `_reply_to_name`
 - `_tumblr_post_link`
 - `_unsubscribe_link`
 - `_web_version_link`
