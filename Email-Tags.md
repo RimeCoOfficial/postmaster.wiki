@@ -6,7 +6,7 @@
 - `_from_email_name`
 - `_tumblr_post_link`
 - `_unsubscribe_link`
-- `_web_link`
+- `_web_version_link`
 - `_current_day`
 - `_current_day_number`
 - `_current_date`
