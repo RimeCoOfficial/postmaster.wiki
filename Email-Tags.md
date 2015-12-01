@@ -14,6 +14,10 @@
 - `_current_month_number`
 - `_current_year`
 
+---
+
+# Sendy.co
+
 ## Essential
 #### HTML
 - Webversion link:  
