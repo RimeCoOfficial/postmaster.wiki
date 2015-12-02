@@ -6,18 +6,18 @@ Pseudo-variable names are enclosed in braces, like this:
 
 ```html
 <html>
-        <head>
-                <title>{blog_title}</title>
-        </head>
-        <body>
-                <h3>{blog_heading}</h3>
+  <head>
+    <title>{blog_title}</title>
+  </head>
+  <body>
+    <h3>{blog_heading}</h3>
 
-        {blog_entries}
-                <h5>{title}</h5>
-                <p>{body}</p>
-        {/blog_entries}
+  {blog_entries}
+    <h5>{title}</h5>
+    <p>{body}</p>
+  {/blog_entries}
 
-        </body>
+  </body>
 </html>
 ```
 
@@ -26,21 +26,21 @@ The above example code allows simple variables to be replaced. What if you would
 
 ```html
 <html>
-        <head>
-                <title>{blog_title}</title>
-        </head>
-        <body>
-                <h3>{blog_heading}</h3>
+  <head>
+    <title>{blog_title}</title>
+  </head>
+  <body>
+    <h3>{blog_heading}</h3>
 
-        {blog_entries}
-                <h5>{title}</h5>
-                <p>{body}</p>
-        {/blog_entries}
+  {blog_entries}
+    <h5>{title}</h5>
+    <p>{body}</p>
+  {/blog_entries}
 
-        </body>
+  </body>
 </html>
 ```
-In the above code you’ll notice a pair of variables: {blog_entries} data... {/blog_entries}. In a case like this, the entire chunk of data between these pairs would be repeated multiple times, corresponding to the number of rows in the “blog_entries” element of the parameters array.
+In the above code you’ll notice a pair of variables: `{blog_entries} data... {/blog_entries}`. In a case like this, the entire chunk of data between these pairs would be repeated multiple times, corresponding to the number of rows in the “blog_entries” element of the parameters array.
 
 Parsing variable pairs is done using the identical code shown above to parse single variables, except, you will add a multi-dimensional array corresponding to your variable pair data. Consider this example
 
