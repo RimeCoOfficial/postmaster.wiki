@@ -1,3 +1,25 @@
+## 
+Simple text substitution for pseudo-variables contained within your HTML files. It can parse simple variables or variable tag pairs.
+
+Pseudo-variable names are enclosed in braces, like this:
+
+```html
+<html>
+        <head>
+                <title>{blog_title}</title>
+        </head>
+        <body>
+                <h3>{blog_heading}</h3>
+
+        {blog_entries}
+                <h5>{title}</h5>
+                <p>{body}</p>
+        {/blog_entries}
+
+        </body>
+</html>
+```
+
 ## System Vars
 Vars | Description | Example
 --- | --- | ---
