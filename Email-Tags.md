@@ -1,57 +1,17 @@
 ## System Vars
-- `_subject`
-- `_to_email`
-- `_to_name`
-- `_reply_to_email`
-- `_reply_to_name`
-- `_tumblr_post_link`
-- `_unsubscribe_link`
-- `_web_version_link`
-- `_current_day`
-- `_current_day_number`
-- `_current_date`
-- `_current_month`
-- `_current_month_number`
-- `_current_year`
-
----
-
-# Sendy.co
-
-## Essential
-#### HTML
-- Webversion link:  
-  `<webversion>View web version</webversion>`
-
-- Unsubscribe link:  
-  `<unsubscribe>Unsubscribe here</unsubscribe>`
-
-#### Plain text or HTML
-- Webversion link:  
-  `[webversion]`
-
-- Unsubscribe link:  
-  `[unsubscribe]`
-
-## Personalization
-#### Plain text or HTML version
-- Name:  
-  `[Name,fallback=]`
-
-- Email:  
-  `[Email]`
-
-- Two digit day of the month (eg. 01 to 31):  
-  `[currentdaynumber]`
-
-- A full textual representation of the day (eg. Friday):  
-  `[currentday]`
-
-- Two digit representation of the month (eg. 01 to 12):  
-  `[currentmonthnumber]`
-
-- Full month name (eg. May):  
-  `[currentmonth]`
-
-- Four digit representation of the year (eg. 2014):  
-  `[currentyear]`
+Vars | Description | Example
+--- | --- | ---
+`_subject` | |
+`_to_email` | | |
+`_to_name` | | |
+`_reply_to_email` | | |
+`_reply_to_name` | | |
+`_tumblr_post_link` | | |
+`_unsubscribe_link` | Unsubscribe link | |
+`_web_version_link` | Web version link | |
+`_current_day` | A full textual representation of the day of the week | *Sunday* through *Saturday* |
+`_current_day_number` | Numeric representation of the day of the week | *1* (for Monday) through *7* (for Sunday) |
+`_current_date` | Day of the month | *1* to *31* |
+`_current_month` | Full textual representation of the month | *January* through *December* |
+`_current_month_number` | Numerical representation of the month | *1* through *12* |
+`_current_year` | Full numeric representation of the year, 4 digits |  *1999* or *2003* |
