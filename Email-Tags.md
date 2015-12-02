@@ -44,18 +44,19 @@ In the above code you’ll notice a pair of variables: {blog_entries} data... {/
 
 Parsing variable pairs is done using the identical code shown above to parse single variables, except, you will add a multi-dimensional array corresponding to your variable pair data. Consider this example
 
-```php
-$data = array(
-        'blog_title'   => 'My Blog Title',
-        'blog_heading' => 'My Blog Heading',
-        'blog_entries' => array(
-                array('title' => 'Title 1', 'body' => 'Body 1'),
-                array('title' => 'Title 2', 'body' => 'Body 2'),
-                array('title' => 'Title 3', 'body' => 'Body 3'),
-                array('title' => 'Title 4', 'body' => 'Body 4'),
-                array('title' => 'Title 5', 'body' => 'Body 5')
-        )
-);
+```
+data[blog_title]          = My Blog Title
+data[blog_heading]        = My Blog Heading
+data[blog_entries][title] = Title 1
+data[blog_entries][body]  = Body 1
+data[blog_entries][title] = Title 2
+data[blog_entries][body]  = Body 2
+data[blog_entries][title] = Title 3
+data[blog_entries][body]  = Body 3
+data[blog_entries][title] = Title 4
+data[blog_entries][body]  = Body 4
+data[blog_entries][title] = Title 5
+data[blog_entries][body]  = Body 5
 ```
 
 ## Usage Notes
