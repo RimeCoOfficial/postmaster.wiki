@@ -103,7 +103,7 @@ data[degrees][degree]=PhD
 // Result: Hello, John Doe (Mr Mr )
 ```
 
-## System Vars
+## Reserved Pseudo-variables
 Vars | Description | Example
 --- | --- | ---
 `_subject` | |
