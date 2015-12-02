@@ -60,17 +60,49 @@ $data = array(
 
 ## Usage Notes
 If you include substitution parameters that are not referenced in your template, they are ignored:
+```
+data[title]=Mr&\
+data[firstname]=John&\
+data[lastname]=Doe
 
-```php
-// 'Hello, {firstname} {lastname}';
-$data = array(
-        'title' => 'Mr',
-        'firstname' => 'John',
-        'lastname' => 'Doe'
-);
-
+// Hello, {firstname} {lastname}
 // Result: Hello, John Doe
 ```
+
+If you do not include a substitution parameter that is referenced in your template, the original pseudo-variable is shown in the result:
+```
+data[title]=Mr&\
+data[firstname]=John&\
+data[lastname]=Doe
+
+// Hello, {firstname} {initials} {lastname}
+// Result: Hello, John {initials} Doe
+```
+
+If you provide a string substitution parameter when an array is expected, i.e. for a variable pair, the substitution is done for the opening variable pair tag, but the closing variable pair tag is not rendered properly:
+```
+data[degree]=Mr&\
+data[firstname]=John&\
+data[lastname]=Doe&\
+data[degrees][degree]=BSc&\
+data[degrees][degree]=PhD
+
+// Hello, {firstname} {lastname} ({degrees}{degree} {/degrees})
+// // Result: Hello, John Doe (Mr{degree} {/degrees})
+```
+
+If you name one of your individual substitution parameters the same as one used inside a variable pair, the results may not be as expected:
+```
+data[degree]=Mr&\
+data[firstname]=John&\
+data[lastname]=Doe&\
+data[degrees][degree]=BSc&\
+data[degrees][degree]=PhD
+
+// Hello, {firstname} {lastname} ({degrees}{degree} {/degrees})
+// Result: Hello, John Doe (Mr Mr )
+```
+
 ## System Vars
 Vars | Description | Example
 --- | --- | ---
