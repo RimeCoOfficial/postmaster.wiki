@@ -112,7 +112,6 @@ Vars | Description | Example
 `_to_name` | | |
 `_reply_to_email` | | |
 `_reply_to_name` | | |
-`_tumblr_post_link` | | |
 `_unsubscribe_link` | Unsubscribe link | |
 `_web_version_link` | Web version link | |
 `_current_day` | A full textual representation of the day of the week | *Sunday* through *Saturday* |
@@ -121,3 +120,4 @@ Vars | Description | Example
 `_current_month` | Full textual representation of the month | *January* through *December* |
 `_current_month_number` | Numerical representation of the month | *1* through *12* |
 `_current_year` | Full numeric representation of the year, 4 digits |  *1999* or *2003* |
+`_campaign_archive_link` | Only for campaign mails | |
