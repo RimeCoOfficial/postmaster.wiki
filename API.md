@@ -1,4 +1,4 @@
-```
+```shell
 curl -X POST -i http://postmaster.example.com/api/transaction/send -d \
 "key=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\
 &message_id=10\
