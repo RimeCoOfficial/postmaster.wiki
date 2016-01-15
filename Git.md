@@ -8,7 +8,7 @@ git update-index --assume-unchanged opsworks/*
 
 When you want to start keeping track again
 ```shell
-git update-index --no-assume-unchanged path/to/file
+git update-index --no-assume-unchanged opsworks/*
 ```
 
 [Github Documentation: update-index](https://help.github.com/articles/ignoring-files)
