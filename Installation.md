@@ -17,5 +17,4 @@
 ## Others
 - [[Google Analytics]]
 - [[GitHub Deploy]]
-- [[Debug (Local)]]
-- [[Git]]
+- [[Debug Setup]]
