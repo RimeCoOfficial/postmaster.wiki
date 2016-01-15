@@ -1,5 +1,5 @@
 ```shell
-curl -X POST -i http://postmaster.example.com/api/transaction/send -d \
+curl -X POST -i http://postmaster.example.com/api/transactional/send -d \
 "key=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\
 &message_id=10\
 &to_name=joe\
