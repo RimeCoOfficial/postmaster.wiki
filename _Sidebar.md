@@ -1,8 +1,7 @@
-[[assets/img/logo.png]]
-
 - [[Home]]
 - [[Installation]]
 - [[Email variables]]
 - [[API]]
 
+[[assets/img/logo.png]]
 Icon made by [Freepik](http://www.freepik.com"Freepik") from [www.flaticon.com](http://www.flaticon.com"Flaticon") is licensed under [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/"Creative Commons BY 3.0")
