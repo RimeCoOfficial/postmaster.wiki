@@ -4,7 +4,6 @@ curl -X POST -i http://postmaster.example.com/api/transactional/send -d \
 &message_id=10\
 &to_name=joe\
 &to_email=joe@example.com\
-&subject[test]=Test\
-&body[foo]=bar\
-&body[bar]=foo"
+&pseudo_var[foo]=bar\
+&pseudo_var[bar]=foo"
 ```
