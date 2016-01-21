@@ -25,7 +25,7 @@ example.com. | MX | 0  smtp.secureserver.net. <br> 10  mailstore1.secureserver.n
 **Email Address:** postmaster@example.com
 
 #### Notifications
-- SNS Topic Configuration: bounces, complaints, deliveries - [[SNS, SQS]]
+- SNS Topic Configuration: bounces, complaints, deliveries [[SNS, SQS]]
 - Email Feedback Forwarding: Disable
 
 #### DKIM
