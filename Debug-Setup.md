@@ -35,10 +35,11 @@ https://gist.github.com/suvozit/6dda7971e240f0a3f282#test
 This will tell git you want to start ignoring the changes to the file
 ```shell
 cd Sites/postmaster
-git update-index --assume-unchanged opsworks/*
+cp setup/pre-commit.sh .git/hooks/pre-commit
+chmod +x .git/hooks/pre-commit
 ```
 
-When you want to start keeping track again
+When you want to start keeping track again uncomment
 ```shell
 git update-index --no-assume-unchanged opsworks/*
 ```
