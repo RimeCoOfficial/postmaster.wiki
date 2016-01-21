@@ -30,16 +30,7 @@ example.com. | MX | 0  smtp.secureserver.net. <br> 10  mailstore1.secureserver.n
 #### DKIM
 Enable
 
-## Emails `postmaster@mail.example.com`
-
-#### Notifications
-- bounces, complaints, deliveries - [SNS Topics](../SNS,-SQS)
-- Email feedback - Disable
-
-#### DKIM
-Enable
-
 ## Domain SPF
 Name | Type | Value
 ---- | ---- | -----
-mail.example.com. | TXT | "<Value>v=spf1 a mx include:amazonses.com ~all</Value>"
+example.com. | TXT | "<Value>v=spf1 a mx include:amazonses.com ~all</Value>"
