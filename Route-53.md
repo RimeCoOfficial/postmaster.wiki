@@ -13,5 +13,5 @@ Domain Name | Type | Record Set Count | Comment | Hosted Zone ID
 mail.example.com. | Public | 6 | |
 
 ### Records
-- 5 [[SES#route-53 - records]] (MX, TXT, 3 CNAME)
+- 4 [[SES#route-53 - records]] (TXT, 3 CNAME)
 - 1 [[SES#domain spf]] (TXT)
