@@ -6,3 +6,15 @@ curl -X POST -i http://postmaster.example.com/api/message/request-transactional 
 &to_email=nemo@example.com\
 &pseudo_vars[foo]=bar"
 ```
+
+```shell
+curl -X POST -i http://postmaster.example.com/api/list-unsubscribe/subscribe/1 -d \
+"key=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\
+&to_name=nemo\
+&to_email=nemo@example.com\
+&custom_id=\
+&metadata[username]=nemo\
+&unsubscribed=1000-00-00 00:00:00\
+&subscribed=20XX-XX-XX XX-XX-XX\
+&updated=20XX-XX-XX XX-XX-XX"
+```
