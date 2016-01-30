@@ -35,7 +35,7 @@ https://gist.github.com/suvozit/6dda7971e240f0a3f282#test
 This will tell git you want to start ignoring the changes to the file
 ```shell
 cd Sites/postmaster
-cp setup/pre-commit.sh .git/hooks/pre-commit
+cp install/pre-commit.sh .git/hooks/pre-commit
 chmod +x .git/hooks/pre-commit
 ```
 
