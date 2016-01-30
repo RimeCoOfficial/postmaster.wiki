@@ -107,9 +107,10 @@ data[degrees][degree]=PhD
 ## Reserved Pseudo-variables
 Vars | Description | Example
 --- | --- | ---
-`request_id` | | |
+`_request_id` | | |
+`_request_id_hash` | | |
 `_subject` | | |
-`list_recipient_id` | | |
+`_list_recipient_id` | | |
 `_to_email` | | |
 `_to_name` | | |
 `_reply_to_email` | | |
