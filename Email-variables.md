@@ -123,3 +123,5 @@ Vars | Description | Example
 `_current_month_number` | Numerical representation of the month | *1* through *12* |
 `_current_year` | Full numeric representation of the year, 4 digits |  *1999* or *2003* |
 `_campaign_archive_link` | Only for campaign mails | |
+`_app_name` | | |
+`_app_base_url` | | |
