@@ -108,7 +108,6 @@ data[degrees][degree]=PhD
 Vars | Description | Example
 --- | --- | ---
 `_request_id` | | |
-`_request_id_hash` | | |
 `_subject` | | |
 `_list_recipient_id` | | |
 `_to_email` | | |
