@@ -115,7 +115,7 @@ Vars | Description | Example
 `_reply_to_email` | | |
 `_reply_to_name` | | |
 `_unsubscribe_link` | Unsubscribe link | |
-`_web_version_link` | Web version link | *https://s3.amazonaws.com/postmaster.localhost/archive/7-8f14e45fceea167a5a36dedd4bea25430fda77af5ec567e2351ce16a0b9958f7.html|txt* |
+`_web_version_link` | Web version link | *https:\/\/s3.amazonaws.com\/postmaster.localhost\/archive\/7-8f14e45fceea167a5a36dedd4bea25430fda77af5ec567e2351ce16a0b9958f7.html|txt* |
 `_current_day` | A full textual representation of the day of the week | *Sunday* through *Saturday* |
 `_current_day_number` | Numeric representation of the day of the week | *1* (for Monday) through *7* (for Sunday) |
 `_current_date` | Day of the month | *1* to *31* |
