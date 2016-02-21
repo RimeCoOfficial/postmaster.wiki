@@ -8,7 +8,7 @@ postmaster.example.com. | Public | 8 | |
 ## `A` Alias
 Name | Type | Value
 ---- | ---- | -----
-postmaster.example.com. | A | dualstack.php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com. [[Load-Balancer#route-53]] [LB]
+postmaster.example.com. | A | dualstack.php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com. [[#|Load Balancer#Route 53]]
 
 
 ## `NS` Nameserver
@@ -25,14 +25,12 @@ postmaster.example.com. | SOA | ns-1111.awsdns-11.co.uk. awsdns-hostmaster.amazo
 ## `CNAME` Subdomain
 Name | Type | Value
 ---- | ---- | -----
-dkim_xxxxx-11111._domainkey.example.com. | CNAME | example.com [[SES#route-53 - records]]
-dkim_xxxxx-22222._domainkey.example.com. | CNAME | example.com [[SES#route-53 - records]]
-dkim_xxxxx-33333._domainkey.example.com. | CNAME | example.com [[SES#route-53 - records]]
+dkim_xxxxx-11111._domainkey.example.com. | CNAME | example.com [[##|SES#Route-53 - records]]
+dkim_xxxxx-22222._domainkey.example.com. | CNAME | example.com [[##|SES#Route-53 - records]]
+dkim_xxxxx-33333._domainkey.example.com. | CNAME | example.com [[##|SES#Route-53 - records]]
 
 ## `TXT`
 Name | Type | Value
 ---- | ---- | -----
-_amazonses.rime.co | TXT | "ses_key-XXXXXXX" [[SES#route-53 - records]]
-rime.co. | TXT | "v=spf1 a mx include:amazonses.com ~all" [[SES#domain spf]]
-
-[LB]: [[Load-Balancer#route-53]]
+_amazonses.rime.co | TXT | "ses_key-XXXXXXX" [[##|SES#Route-53 - records]]
+rime.co. | TXT | "v=spf1 a mx include:amazonses.com ~all" [[###|SES#domain spf]]
