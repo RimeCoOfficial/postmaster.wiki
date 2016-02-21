@@ -1,12 +1,8 @@
 ## SNS Topics
-- ses-bounces
-- ses-complaints
-- ses-deliveries
+- ses-notifications
 
 ## SQS Queues
 **Region:** US East (N. Virginia) `Default`
-- ses-bounces
-- ses-complaints
-- ses-deliveries
+- ses-notifications
 
 Subscribe the queues to respective notification topics.
