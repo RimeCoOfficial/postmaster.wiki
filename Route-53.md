@@ -14,8 +14,7 @@ postmaster.example.com. | A | dualstack.php-lb-XXXXXXXXXX.us-east-1.elb.amazonaw
 ## `NS` Nameserver
 Name | Type | Value
 ---- | ---- | -----
-postmaster.example.com. | NS | ns-1111.awsdns-11.co.uk. <br> ns-2222.awsdns-22.org. <br> ns-333.awsdns-33.com. <br> ns-444.awsdns-44.net.
-rime.co. | NS | ns-1111.awsdns-11.co.uk. <br> ns-2222.awsdns-22.org. <br> ns-333.awsdns-33.com. <br> ns-444.awsdns-44.net. `Default`
+postmaster.rime.co. | NS | ns-1111.awsdns-11.co.uk. <br> ns-2222.awsdns-22.org. <br> ns-333.awsdns-33.com. <br> ns-444.awsdns-44.net. `Default`
 
 ## `SOA` Default
 Name | Type | Value
