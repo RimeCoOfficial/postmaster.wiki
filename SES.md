@@ -14,12 +14,6 @@ XXXXX._domainkey.example.com. | CNAME | XXXXX.dkim.amazonses.com
 XXXXX._domainkey.example.com. | CNAME | XXXXX.dkim.amazonses.com
 XXXXX._domainkey.example.com. | CNAME | XXXXX.dkim.amazonses.com
 
-#### GoDaddy settings for incoming mails
-
-Name | Type | Value
----- | ---- | -----
-example.com. | MX | 0  smtp.secureserver.net. <br> 10  mailstore1.secureserver.net.
-
 ## Email Addresses
 ## Verify a new Email Address
 **Email Address:** postmaster@example.com
