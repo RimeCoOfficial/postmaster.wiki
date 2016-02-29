@@ -23,7 +23,7 @@ Branch/Revision | master
 :--- | :---
 **IAM role** | aws-opsworks-service-role `Default`
 **IAM instance profile** | aws-opsworks-ec2-role `Default`
-**Hostname theme** | Baked Goods
+**Hostname theme** | Greek Deities
 **OpsWorks Agent version** | *Auto-update* Use latest version `Default`
 **Custom JSON** | [blob/master/opsworks/custom.json](../blob/master/opsworks/custom.json)
 
