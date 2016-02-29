@@ -1,1 +1,1 @@
-![](https://static.rime.co/postmaster/favicon.ico)
+@
