@@ -82,5 +82,3 @@ Update `db_hostname` in [../blob/master/opsworks/custom.json#L9](../blob/master/
 DB Engine | mysql
 :--- | :---
 DB Instance Class | db.t2.micro
-results in the following warning
-`Provisioning less than 100 GB of General Purpose (SSD) storage for high throughput workloads could result in higher latencies upon exhaustion of the initial General Purpose (SSD) IO credit balance. Click here for more details.`
