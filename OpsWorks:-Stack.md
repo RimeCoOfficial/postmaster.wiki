@@ -16,6 +16,15 @@ Repository URL | https://github.com/RimeOfficial/opsworks-cookbooks
 Repository SSH key | –
 Branch/Revision | master
 **Manage Berkshelf** | No
+
+
+## Advanced options
+**Default root device type** | EBS backed `Default`
+:--- | :---
+**IAM role** | aws-opsworks-service-role `Default`
+**IAM instance profile** | aws-opsworks-ec2-role `Default`
+**Hostname theme** | Baked Goods
+**OpsWorks Agent version** | *Auto-update* Use latest version `Default`
 **Custom JSON** | [blob/master/opsworks/custom.json](../blob/master/opsworks/custom.json)
 
 > #### IAM
