@@ -19,13 +19,13 @@ All traffic | All | All | 0.0.0.0/0
 ---
 
 ## Parameter Group
-Parameter Group Family | mysql5.6  
+Parameter Group Family | mysql5.7  
 :--- | :---
 Name | basic-pg
 Description | basic pg
 
 ### Parameters Comparison
-Parameter | basic-pg | default.mysql5.6
+Parameter | basic-pg | default
 :--- | :--- | :---
 slow_query_log | 1 | &lt;engine-default&gt;
 innodb_autoinc_lock_mode | 0 | &lt;engine-default&gt;
@@ -38,7 +38,7 @@ innodb_autoinc_lock_mode | 0 | &lt;engine-default&gt;
 DB Engine | mysql
 :--- | :---
 License Model | General Public License
-DB Engine Version | 5.6.23
+DB Engine Version | 5.7.10
 DB Instance Class | db.t2.micro
 Multi-AZ Deployment | No
 Storage Type | General Purpose (SSD) `Default`
@@ -64,7 +64,7 @@ Database Name | ci_postmaster
 :--- | :---
 Database Port | 3306 `Default`
 DB Parameter Group | basic-pg
-Option Group | default.mysql5.6 `Default`
+Option Group | default.mysql5.7 `Default`
 
 #### Backup
 `Default`
