@@ -12,6 +12,15 @@ User | awsuser
 :--- | :---
 Password | mypassword
 
+## Recipes
+Repository URL | `https://github.com/RimeOfficial/opsworks-cookbooks`
+:--- | :---
+Setup     | 
+Configure | 
+Deploy    | `composer::install`, `phpenv::php_env_vars`, `cronjobs::default`
+Undeploy  | 
+Shutdown  | 
+
 ## Instances
 Hostname | puff-pastry `Default`
 :--- | :---
@@ -24,13 +33,3 @@ Hostname | donut `Default`
 Size | t2.micro
 Subnet | `Default`
 Scaling type | Load-based
-
-
-## Recipes
-Repository URL | `https://github.com/RimeOfficial/opsworks-cookbooks`
-:--- | :---
-Setup     | 
-Configure | 
-Deploy    | `composer::install`, `phpenv::php_env_vars`, `cronjobs::default`
-Undeploy  | 
-Shutdown  | 
