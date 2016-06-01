@@ -15,3 +15,25 @@ Next, add a tracking image to the pages you want to track:
 
 
 Replace `"ga=UA-XXXXXXXX-X"` in [blob/master/opsworks/custom.json#L17](../blob/master/opsworks/custom.json#L17)
+
+[blob/master/application/libraries/Lib_message.php#L162-198](../blob/master/application/libraries/Lib_message.php#L162-198)
+```
+    // 2. GA stats (event: click)
+    // Campaign Source    utm_source=[list]
+    // Campaign Name      utm_campaign=[message_id]
+    // Campaign Medium    utm_medium=email
+    // Campaign Content   utm_content=hyperlink
+
+    // 3. GA stats (event: open)
+    // Version            v=1
+    // Events             t=event&ec=email&ea=open
+    // Tracking ID        tid=UA-XXXXX-Y
+    // Client ID          cid=[list_id]
+    // User ID            uid=[recipient_id]
+    // Campaign Source    cs=[list]
+    // Campaign Name      cn=[message_id]
+    // Campaign Medium    cm=email
+    // Document Path      dp=/email/open/{_request_id}
+    // Document Title     dt=[subject] The document title (&dt) should be the subject line of the email.
+    // Document Encoding  de=UTF-8
+```
