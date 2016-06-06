@@ -20,7 +20,7 @@ Ping Protocol | TCP
 Ping Port | 80
 
 # Route 53
-Name: | postmaster.rime.co.  
+Name: | postmaster.example.com.  
 :--- | :---
 Type: | A  - IPv4 address
 Alias: |Yes

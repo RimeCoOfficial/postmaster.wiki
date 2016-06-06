@@ -1,5 +1,3 @@
-![](https://static.rime.co/postmaster/favicon.ico)
-
 ## Installation:
 
 1. [[OpsWorks: Stack]]
