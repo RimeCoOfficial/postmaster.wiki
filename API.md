@@ -1,14 +1,28 @@
+## API path
+`http://postmaster.example.com/api`
+
 ```shell
-curl -X POST -i http://postmaster.example.com/api/message/request-transactional -d \
+request/transactional/{message_id}
+recipient/subscribe/{list}
+recipient/unsubscribe/{list}
+recipient/update-metadata/{list}
+archive/get-info/{request_id}/{unsubscribe_key}
+```
+
+## /`request/transactional/{message_id}`
+Example:
+```shell
+curl -X POST -i http://example.email/api/request/transactional/1 -d \
 "key=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\
-&message_id=1\
 &to_name=nemo\
 &to_email=nemo@example.com\
 &pseudo_vars[foo]=bar"
 ```
 
+## /`recipient/subscribe/{list}`
+Example:
 ```shell
-curl -X POST -i http://postmaster.example.com/api/list-unsubscribe/subscribe/test -d \
+curl -X POST -i http://example.email/api/recipient/subscribe/test -d \
   "key=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\
   &to_name=nemo\
   &to_email=nemo@example.com\
