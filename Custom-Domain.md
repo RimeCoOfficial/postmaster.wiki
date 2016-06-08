@@ -1,9 +1,11 @@
 Replace `example.com` with `postmaster.example.com` for subdomain configuration
 
-## Hosted Zone `postmaster`
-Domain Name | Type | Record Set Count | Comment | Hosted Zone ID
------------ | ---- | ---------------- | ------- | --------------
-example.com. | Public | 8 | |
+## Create Hosted Zone
+
+Domain Name | example.com
+:--- | :--- 
+Comment | Email server
+Type | Public Hosted Zone `Default`
 
 ## Record Set
 ### `NS` Nameserver `Default`
