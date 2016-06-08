@@ -24,5 +24,5 @@ Ping Port | 80
 http://php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com
 ```
 
-## For custom domain `example.com` or subdomain `postmaster.example.com`
-[[Custom Domain]] config
+## Custom Domain Configuration
+[[Custom Domain]]
