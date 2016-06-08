@@ -19,7 +19,7 @@ Name | Type | Value
 example.com. | SOA | ns-1111.awsdns-11.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400
 
 ### `A` Alias
-Name: | postmaster.example.com.  
+Name: | example.com.  
 :--- | :---
 Type: | A  - IPv4 address
 Alias: |Yes
