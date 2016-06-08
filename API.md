@@ -1,4 +1,4 @@
-## API path
+## Path
 `http://example.com/api`
 
 ```shell
@@ -9,7 +9,7 @@ recipient/update-metadata/{list}
 archive/get-info/{request_id}/{unsubscribe_key}
 ```
 
-## /`request/transactional/{message_id}`
+## `request/transactional/{message_id}`
 Example:
 ```shell
 curl -X POST -i http://example.com/api/request/transactional/1 -d \
@@ -19,7 +19,7 @@ curl -X POST -i http://example.com/api/request/transactional/1 -d \
 &pseudo_vars[foo]=bar"
 ```
 
-## /`recipient/subscribe/{list}`
+## `recipient/subscribe/{list}`
 Example:
 ```shell
 curl -X POST -i http://example.com/api/recipient/subscribe/test -d \
