@@ -19,13 +19,10 @@ Ping Protocol | TCP
 :--- | :---
 Ping Port | 80
 
-# Route 53
-Name: | postmaster.example.com.  
-:--- | :---
-Type: | A  - IPv4 address
-Alias: |Yes
-Alias Target: | -- *Elastic Load Balancers* -- PHP-LB
+## URL
+```
+http://php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com
+```
 
-Name | Type | Value
----- | ---- | -----
-postmaster.example.com | A | ALIAS dualstack.php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com.
+## For custom domain `example.com` subdomain `postmaster.example.com`
+[[Custom Domain]] config
