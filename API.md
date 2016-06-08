@@ -1,5 +1,5 @@
 ## API path
-`http://postmaster.example.com/api`
+`http://example.com/api`
 
 ```shell
 request/transactional/{message_id}
@@ -12,7 +12,7 @@ archive/get-info/{request_id}/{unsubscribe_key}
 ## /`request/transactional/{message_id}`
 Example:
 ```shell
-curl -X POST -i http://example.email/api/request/transactional/1 -d \
+curl -X POST -i http://example.com/api/request/transactional/1 -d \
 "key=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\
 &to_name=nemo\
 &to_email=nemo@example.com\
@@ -22,7 +22,7 @@ curl -X POST -i http://example.email/api/request/transactional/1 -d \
 ## /`recipient/subscribe/{list}`
 Example:
 ```shell
-curl -X POST -i http://example.email/api/recipient/subscribe/test -d \
+curl -X POST -i http://example.com/api/recipient/subscribe/test -d \
   "key=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\
   &to_name=nemo\
   &to_email=nemo@example.com\
