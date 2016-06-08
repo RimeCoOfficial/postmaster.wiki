@@ -21,7 +21,7 @@ Branch/Revision | master
 `-`
 
 ## Add Domains
-postmaster.example.com
+`-`
 
 ## SSL Settings
 Enable SSL | No
