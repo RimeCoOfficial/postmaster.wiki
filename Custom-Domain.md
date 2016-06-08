@@ -21,8 +21,8 @@ Name: | postmaster.example.com.
 :--- | :---
 Type: | A  - IPv4 address
 Alias: |Yes
-Alias Target: | -- *Elastic Load Balancers* -- PHP-LB
+Alias Target: | -- *Elastic Load Balancers* -- PHP-LB [[LB|Load Balancer]]
 
 Name | Type | Value
 ---- | ---- | -----
-example.com. | A | dualstack.php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com. [[LB|Load Balancer#Route 53]]
+example.com. | A | dualstack.php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com.
