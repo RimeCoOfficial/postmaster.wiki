@@ -1,3 +1,5 @@
+*[[Custom Subdomain|Custom Domain]] config*
+
 ## `CNAME` Subdomain
 Name | Type | Value
 ---- | ---- | -----
@@ -10,6 +12,3 @@ Name | Type | Value
 ---- | ---- | -----
 _amazonses.example.com | TXT | "ses_key-XXXXXXX" [[SES|SES#Route-53 - records]]
 example.com. | TXT | "v=spf1 a mx include:amazonses.com ~all" [[SPF|SES#domain spf]]
-
-## `postmaster.example.com`
-*[[Custom Subdomain|Custom Domain]] config*
