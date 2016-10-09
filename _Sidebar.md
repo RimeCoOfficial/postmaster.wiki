@@ -1,7 +1,7 @@
 ## Installation
 
 1. [[OpsWorks: Stack]]
-- [[Load Balancer]]
+- [[EC2: Load Balancer]]
 - [[RDS]]
 - [[phpMyAdmin]]
 - [[OpsWorks: App]]
