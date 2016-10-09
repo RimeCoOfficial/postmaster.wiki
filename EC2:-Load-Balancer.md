@@ -30,19 +30,12 @@ sg-XXXXXXXX | default | AWS-OpsWorks-LB-Server | AWS OpsWorks load balancer - do
 
 ## Step 4: Configure Routing
 
-##5. Register Targets
+## Step 5. Register Targets
+Name: target
 
-## 6. Review
+## Step 6. Review
 
 ---
-
-## Step 3: Security Settings
-`Default`
-
-## Step 4: Health Check
-Ping Protocol | TCP
-:--- | :---
-Ping Port | 80
 
 ## URL
 ```
