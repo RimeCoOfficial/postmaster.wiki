@@ -41,7 +41,7 @@ Ping Protocol | TCP
 ## Step 6: Add Tags
 `Default`
 
-## URL
+## Step 7. Review and Create
 ```
 http://php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com
 ```
