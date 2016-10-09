@@ -1,11 +1,17 @@
-# Application Load Balancer
+Application Load Balancer
 
-
-## Step 1: Configuration
-
-Load Balancer name: | PHP-LB
+## Step 1: Configure Load Balancer
+#### Basic Configuration
+Name: | PHP-LB
 :--- | :---
-Create LB Inside: | My Default VPC `Default`
+Scheme: | internet-facing `Default`
+
+#### Listeners
+Load Balancer Protocol | Load Balancer Port
+:--- | :---
+HTTP | 80
+
+My Default VPC `Default`
 
 ## Step 2: Security Groups
 **Assign a security group:** Select an existing security group
