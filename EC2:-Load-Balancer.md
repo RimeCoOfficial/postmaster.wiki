@@ -1,12 +1,14 @@
-Application Load Balancer
+Classic Load Balancer
 
-## Step 1: Configure Load Balancer
+## Step 1: Define Load Balancer
 #### Basic Configuration
-Name: | PHP-LB
+Load Balancer name: | PHP-LB
 :--- | :---
-Scheme: | internet-facing `Default`
+Create LB Inside: | My Default VPC `Default`
+Create an internal load balancer: | ☑️ `Default`
 
-#### Listeners
+Listener Configuration: 
+
 Load Balancer Protocol | Load Balancer Port
 :--- | :---
 HTTP | 80 `Default`
@@ -17,10 +19,7 @@ VPC: vpc-dasd12 `Default`
 
 Selecte all subnets
 
-## Step 2: Configure Security Settings
-`!!!`
-
-## Step 3: Configure Security Groups
+## Step 2: Assign Security Groups
 
 **Assign a security group:** Select an existing security group
 
@@ -28,19 +27,26 @@ Security Group ID | Name | Description
 --- | --- | ---
 sg-XXXXXXXX | default | AWS-OpsWorks-LB-Server | AWS OpsWorks load balancer - do not change or delete
 
-## Step 4: Configure Routing
+## Step 3: Configure Security Settings
+`Improve your load balancer's security. Your load balancer is not using any secure listener.`
 
-## Step 5. Register Targets
-Name: target
+## Step 4: Configure Health Check
+Ping Protocol | TCP		
+-:--- | :---		
+-Ping Port | 80		
 
-## Step 6. Review
+## Step 5: Add EC2 Instances
+`Default`
 
----
+## Step 6: Add Tags
+`Default`
 
 ## URL
 ```
 http://php-lb-XXXXXXXXXX.us-east-1.elb.amazonaws.com
 ```
+
+---
 
 ## Custom Domain Configuration
 [[Custom Domain]]
