@@ -1,3 +1,6 @@
+# Application Load Balancer
+
+
 ## Step 1: Configuration
 
 Load Balancer name: | PHP-LB
