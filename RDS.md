@@ -77,5 +77,5 @@ Option Group | default.mysql5.7 `Default`
 
 ---
 
-## Config
+# Config
 Update `db_hostname` in [../blob/master/opsworks/custom.json#L9](../blob/master/opsworks/custom.json#L9)
