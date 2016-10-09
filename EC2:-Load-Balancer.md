@@ -9,16 +9,32 @@ Scheme: | internet-facing `Default`
 #### Listeners
 Load Balancer Protocol | Load Balancer Port
 :--- | :---
-HTTP | 80
+HTTP | 80 `Default`
+HTTPS | 443
 
-My Default VPC `Default`
+#### Availability Zones
+VPC: vpc-dasd12 `Default`
 
-## Step 2: Security Groups
+Selecte all subnets
+
+## Step 2: Configure Security Settings
+`!!!`
+
+## Step 3: Configure Security Groups
+
 **Assign a security group:** Select an existing security group
 
 Security Group ID | Name | Description
 --- | --- | ---
 sg-XXXXXXXX | default | AWS-OpsWorks-LB-Server | AWS OpsWorks load balancer - do not change or delete
+
+## Step 4: Configure Routing
+
+##5. Register Targets
+
+## 6. Review
+
+---
 
 ## Step 3: Security Settings
 `Default`
