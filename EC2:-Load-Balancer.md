@@ -12,7 +12,6 @@ Listener Configuration:
 Load Balancer Protocol | Load Balancer Port
 :--- | :---
 HTTP | 80 `Default`
-HTTPS | 443
 
 #### Availability Zones
 VPC: vpc-dasd12 `Default`
@@ -28,9 +27,11 @@ Security Group ID | Name | Description
 sg-XXXXXXXX | default | AWS-OpsWorks-LB-Server | AWS OpsWorks load balancer - do not change or delete
 
 ## Step 3: Configure Security Settings
-`Improve your load balancer's security. Your load balancer is not using any secure listener.`
+
+`Default` Improve your load balancer's security. Your load balancer is not using any secure listener.
 
 ## Step 4: Configure Health Check
+
 Ping Protocol | TCP		
 -:--- | :---		
 -Ping Port | 80		
