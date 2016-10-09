@@ -2,7 +2,7 @@
 #### OpsWorks
 Layer type | PHP App Server
 :--- | :---
-Elastic Load Balancer | PHP-LB ([[Load Balancer]])
+Elastic Load Balancer | PHP-LB ([[EC2: Load Balancer]])
 Instance Shutdown Behavior | Wait `Default`
 
 #### RDS
