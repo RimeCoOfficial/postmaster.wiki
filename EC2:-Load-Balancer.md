@@ -32,9 +32,9 @@ sg-XXXXXXXX | default | AWS-OpsWorks-LB-Server | AWS OpsWorks load balancer - do
 
 ## Step 4: Configure Health Check
 
-Ping Protocol | TCP		
--:--- | :---		
--Ping Port | 80		
+Ping Protocol | TCP  	
+:--- | :---  
+Ping Port | 80  
 
 ## Step 5: Add EC2 Instances
 `Default`
