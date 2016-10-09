@@ -69,8 +69,6 @@ Database Port | 3306 `Default`
 DB Parameter Group | basic-pg
 Option Group | default.mysql5.7 `Default`
 
----
-
 #### Backup
 `Default`
 
