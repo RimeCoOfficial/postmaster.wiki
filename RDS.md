@@ -30,6 +30,7 @@ Parameter | basic-pg | default
 slow_query_log | 1 | &lt;engine-default&gt;
 innodb_autoinc_lock_mode | 0 | &lt;engine-default&gt;
 
+---
 
 # RDS: Instance
 ## Select Engine
