@@ -5,7 +5,7 @@ Classic Load Balancer
 Load Balancer name: | PHP-LB
 :--- | :---
 Create LB Inside: | My Default VPC `Default`
-Create an internal load balancer: | ☑️ `Default`
+Create an internal load balancer: | No `Default`
 
 Listener Configuration: 
 
